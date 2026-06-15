@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Benjamin Viganne Coaching - Transformation Physique</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- NAVIGATION FIXE EN HAUT -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>BV Coaching</h1>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#produits">Produits</a></li>
+                <li><a href="#resultats">Résultats</a></li>
+                <li><a href="#apropos">À Propos</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SECTION ACCUEIL -->
+    <section id="accueil" class="hero">
+        <div class="hero-content">
+            <h2 class="hero-title">Benjamin Viganne Coaching</h2>
+            <p class="hero-subtitle">Transformation physique et accompagnement personnalisé</p>
+            <a href="#contact" class="btn btn-primary">Me contacter</a>
+        </div>
+        <!-- MODIFIER CETTE IMAGE : remplacez "hero.jpg" par votre image -->
+        <img src="images/hero.jpg" alt="Hero Background" class="hero-img">
+    </section>
+
+    <!-- SECTION SERVICES -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Nos Services</h2>
+            <div class="services-grid">
+                <!-- CARTE SERVICE 1 - FACILE À MODIFIER -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <!-- MODIFIER : Titre du service -->
+                    <h3>Coaching Fitness</h3>
+                    <!-- MODIFIER : Description du service -->
+                    <p>Programme personnalisé adapté à vos objectifs avec suivi hebdomadaire et ajustements constants.</p>
+                </div>
+
+                <!-- CARTE SERVICE 2 - FACILE À MODIFIER -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <!-- MODIFIER : Titre du service -->
+                    <h3>Nutrition & Alimentation</h3>
+                    <!-- MODIFIER : Description du service -->
+                    <p>Plans alimentaires sur mesure pour maximiser vos résultats et votre bien-être général.</p>
+                </div>
+
+                <!-- CARTE SERVICE 3 - FACILE À MODIFIER -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <!-- MODIFIER : Titre du service -->
+                    <h3>Coaching Vidéo</h3>
+                    <!-- MODIFIER : Description du service -->
+                    <p>Sessions de coaching en ligne pour plus de flexibilité et d'accessibilité.</p>
+                </div>
+
+                <!-- CARTE SERVICE 4 - FACILE À MODIFIER -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <!-- MODIFIER : Titre du service -->
+                    <h3>Bien-être & Santé</h3>
+                    <!-- MODIFIER : Description du service -->
+                    <p>Accompagnement complet pour une meilleure qualité de vie et une santé optimale.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION PRODUITS RECOMMANDÉS -->
+    <section id="produits" class="produits">
+        <div class="container">
+            <h2 class="section-title">Produits Recommandés</h2>
+            <div class="produits-grid" id="produitsGrid">
+                <!-- LES CARTES DE PRODUITS SONT GÉNÉRÉES PAR JAVASCRIPT -->
+                <!-- Voir script.js pour ajouter/modifier les produits -->
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION RÉSULTATS (AVANT/APRÈS) -->
+    <section id="resultats" class="resultats">
+        <div class="container">
+            <h2 class="section-title">Nos Résultats</h2>
+            <div class="resultats-grid" id="resultatsGrid">
+                <!-- LES PHOTOS AVANT/APRÈS SONT GÉNÉRÉES PAR JAVASCRIPT -->
+                <!-- Voir script.js pour ajouter/modifier les résultats -->
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION À PROPOS -->
+    <section id="apropos" class="apropos">
+        <div class="container">
+            <h2 class="section-title">À Propos de Benjamin Viganne</h2>
+            <div class="apropos-content">
+                <!-- MODIFIER CETTE IMAGE : remplacez "benjamin.jpg" par votre photo -->
+                <img src="images/benjamin.jpg" alt="Benjamin Viganne" class="apropos-img">
+                <div class="apropos-text">
+                    <!-- MODIFIER : Titre -->
+                    <h3>Coach Sportif Professionnel</h3>
+                    <!-- MODIFIER : Texte de présentation (vous pouvez écrire plusieurs paragraphes) -->
+                    <p>Avec plus de 10 ans d'expérience dans le coaching sportif et la transformation physique, je suis passionné par l'accompagnement de mes clients vers leurs objectifs.</p>
+                    <p>Mon approche personnalisée combine l'expérience, la science et une grande dose de motivation pour garantir des résultats durables et une transformation complète.</p>
+                    <p>Que vous soyez débutant ou athlète confirmé, je suis là pour vous aider à repousser vos limites et découvrir votre vrai potentiel.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION CONTACT -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Me Contacter</h2>
+            <div class="contact-content">
+                <!-- FORMULAIRE DE CONTACT -->
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Votre nom" required>
+                    <input type="email" placeholder="Votre email" required>
+                    <input type="tel" placeholder="Votre téléphone">
+                    <textarea placeholder="Votre message" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Envoyer</button>
+                </form>
+
+                <!-- INFORMATIONS DE CONTACT -->
+                <div class="contact-info">
+                    <h3>Informations de Contact</h3>
+                    <!-- MODIFIER : Email -->
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:contact@benjaminviganne.com">contact@benjaminviganne.com</a></p>
+                    <!-- MODIFIER : Téléphone (optionnel) -->
+                    <p><i class="fas fa-phone"></i> <a href="tel:+33612345678">+33 6 12 34 56 78</a></p>
+
+                    <!-- RÉSEAUX SOCIAUX -->
+                    <div class="social-links">
+                        <!-- MODIFIER : Lien Instagram -->
+                        <a href="https://instagram.com/benjaminviganne" target="_blank" class="social-btn">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <!-- MODIFIER : Lien TikTok -->
+                        <a href="https://tiktok.com/@benjaminviganne" target="_blank" class="social-btn">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Benjamin Viganne Coaching. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
